@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/countrySelectionFragment">
+
+    <fragment
+        android:id="@+id/countrySelectionFragment"
+        android:name="com.akshata.oorido.ui.fragment.CountrySelectionFragment"
+        android:label="Country Selection"
+        tools:layout="@layout/fragment_country_selection">
+        <action
+            android:id="@+id/action_countrySelectionFragment_to_statusFragment"
+            app:destination="@id/statusFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/statusFragment"
+        android:name="com.akshata.oorido.ui.fragment.StatusFragment"
+        android:label="Transfer Status"
+        tools:layout="@layout/fragment_status" />
+
+</navigation>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="dark_blue">#1F2937</color>
+    <color name="light_gray">#F3F4F6</color>
+    <color name="gray">#9CA3AF</color>
+    <color name="light_blue">#E0E7FF</color>
+    <color name="primary_blue">#1E40AF</color>
+    <color name="dark_navy">#1E3A8A</color>
+    <color name="gold">#D4AF37</color>
+    <color name="secondary_gray">#8B9DB6</color>
+    <color name="light_secondary_gray">#D1D9E6</color>
+    <color name="inactive_gray">#BFCCDA</color>
+</resources>

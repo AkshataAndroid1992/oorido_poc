@@ -1,0 +1,13 @@
+# Gradle files
+.gradle/
+build/
+.idea/
+*.iml
+*.apk
+*.ap_
+*.dex
+*.class
+*.log
+*.jks
+*.keystore
+local.properties
